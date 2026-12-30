@@ -1,0 +1,1031 @@
+Folder PATH listing for volume Windows-NVMe
+Volume serial number is 3B97-08B0
+C:.
+|   .env.example
+|   .flutter-plugins-dependencies
+|   .gitignore
+|   .metadata
+|   analysis_options.yaml
+|   arthania_store.iml
+|   pubspec.lock
+|   pubspec.yaml
+|   README.md
+|   tree.txt
+|   
++---.dart_tool
+|   |   package_config.json
+|   |   package_graph.json
+|   |   version
+|   |   
+|   +---chrome-device
+|   |   \---Default
+|   |       |   Account Web Data
+|   |       |   Account Web Data-journal
+|   |       |   Affiliation Database
+|   |       |   Affiliation Database-journal
+|   |       |   BookmarkMergedSurfaceOrdering
+|   |       |   declarative_performance_observer.db
+|   |       |   declarative_performance_observer.db-journal
+|   |       |   DIPS
+|   |       |   Favicons
+|   |       |   Favicons-journal
+|   |       |   heavy_ad_intervention_opt_out.db
+|   |       |   heavy_ad_intervention_opt_out.db-journal
+|   |       |   History
+|   |       |   History-journal
+|   |       |   LOCK
+|   |       |   LOG
+|   |       |   LOG.old
+|   |       |   Login Data
+|   |       |   Login Data For Account
+|   |       |   Login Data For Account-journal
+|   |       |   Login Data-journal
+|   |       |   MediaDeviceSalts
+|   |       |   MediaDeviceSalts-journal
+|   |       |   Network Action Predictor
+|   |       |   Network Action Predictor-journal
+|   |       |   Preferences
+|   |       |   PreferredApps
+|   |       |   README
+|   |       |   Secure Preferences
+|   |       |   ServerCertificate
+|   |       |   ServerCertificate-journal
+|   |       |   Shortcuts
+|   |       |   Shortcuts-journal
+|   |       |   Top Sites
+|   |       |   Top Sites-journal
+|   |       |   Web Data
+|   |       |   Web Data-journal
+|   |       |   
+|   |       +---AutofillStrikeDatabase
+|   |       |       LOCK
+|   |       |       LOG
+|   |       |       LOG.old
+|   |       |       
+|   |       +---blob_storage
+|   |       |   +---030490fc-4700-4832-bad6-23635a64f091
+|   |       |   +---0950fe58-eb93-441a-9b11-578f8a5c9f9c
+|   |       |   +---6ec9908a-4d0e-43e7-af7d-5529d9b6f350
+|   |       |   \---a08cad7e-2307-4b01-aed9-edd6212eec24
+|   |       +---BudgetDatabase
+|   |       |       LOCK
+|   |       |       LOG
+|   |       |       LOG.old
+|   |       |       
+|   |       +---chrome_cart_db
+|   |       |       LOCK
+|   |       |       LOG
+|   |       |       LOG.old
+|   |       |       
+|   |       +---ClientCertificates
+|   |       |       LOCK
+|   |       |       LOG
+|   |       |       LOG.old
+|   |       |       
+|   |       +---commerce_subscription_db
+|   |       |       LOCK
+|   |       |       LOG
+|   |       |       LOG.old
+|   |       |       
+|   |       +---discounts_db
+|   |       |       LOCK
+|   |       |       LOG
+|   |       |       LOG.old
+|   |       |       
+|   |       +---discount_infos_db
+|   |       |       LOCK
+|   |       |       LOG
+|   |       |       LOG.old
+|   |       |       
+|   |       +---Download Service
+|   |       |   +---EntryDB
+|   |       |   |       LOCK
+|   |       |   |       LOG
+|   |       |   |       LOG.old
+|   |       |   |       
+|   |       |   \---Files
+|   |       +---Extension Rules
+|   |       |       000003.log
+|   |       |       000006.log
+|   |       |       CURRENT
+|   |       |       LOCK
+|   |       |       LOG
+|   |       |       LOG.old
+|   |       |       MANIFEST-000002
+|   |       |       MANIFEST-000004
+|   |       |       
+|   |       +---Extension Scripts
+|   |       |       000003.log
+|   |       |       000006.log
+|   |       |       CURRENT
+|   |       |       LOCK
+|   |       |       LOG
+|   |       |       LOG.old
+|   |       |       MANIFEST-000002
+|   |       |       MANIFEST-000004
+|   |       |       
+|   |       +---Extension State
+|   |       |       000003.log
+|   |       |       000006.log
+|   |       |       000008.log
+|   |       |       000011.log
+|   |       |       CURRENT
+|   |       |       LOCK
+|   |       |       LOG
+|   |       |       LOG.old
+|   |       |       MANIFEST-000002
+|   |       |       MANIFEST-000004
+|   |       |       MANIFEST-000007
+|   |       |       MANIFEST-000009
+|   |       |       
+|   |       +---Feature Engagement Tracker
+|   |       |   +---AvailabilityDB
+|   |       |   |       LOCK
+|   |       |   |       LOG
+|   |       |   |       LOG.old
+|   |       |   |       
+|   |       |   \---EventDB
+|   |       |           LOCK
+|   |       |           LOG
+|   |       |           LOG.old
+|   |       |           
+|   |       +---GCM Store
+|   |       |   \---Encryption
+|   |       |           000003.log
+|   |       |           000005.log
+|   |       |           000007.log
+|   |       |           000009.log
+|   |       |           CURRENT
+|   |       |           LOCK
+|   |       |           LOG
+|   |       |           LOG.old
+|   |       |           MANIFEST-000002
+|   |       |           MANIFEST-000004
+|   |       |           MANIFEST-000006
+|   |       |           MANIFEST-000008
+|   |       |           
+|   |       +---Local Storage
+|   |       |   \---leveldb
+|   |       |           000003.log
+|   |       |           000005.ldb
+|   |       |           000006.log
+|   |       |           000008.log
+|   |       |           000010.ldb
+|   |       |           000011.log
+|   |       |           CURRENT
+|   |       |           LOCK
+|   |       |           LOG
+|   |       |           LOG.old
+|   |       |           MANIFEST-000002
+|   |       |           MANIFEST-000004
+|   |       |           MANIFEST-000007
+|   |       |           MANIFEST-000009
+|   |       |           
+|   |       +---Network
+|   |       |       Cookies
+|   |       |       Cookies-journal
+|   |       |       Device Bound Sessions
+|   |       |       Device Bound Sessions-journal
+|   |       |       Network Persistent State
+|   |       |       NetworkDataMigrated
+|   |       |       Reporting and NEL
+|   |       |       Reporting and NEL-journal
+|   |       |       TransportSecurity
+|   |       |       Trust Tokens
+|   |       |       Trust Tokens-journal
+|   |       |       
+|   |       +---optimization_guide_hint_cache_store
+|   |       |       LOCK
+|   |       |       LOG
+|   |       |       LOG.old
+|   |       |       
+|   |       +---parcel_tracking_db
+|   |       |       LOCK
+|   |       |       LOG
+|   |       |       LOG.old
+|   |       |       
+|   |       +---PersistentOriginTrials
+|   |       |       LOCK
+|   |       |       LOG
+|   |       |       LOG.old
+|   |       |       
+|   |       +---Safe Browsing Network
+|   |       |       NetworkDataMigrated
+|   |       |       
+|   |       +---Segmentation Platform
+|   |       |   +---SegmentInfoDB
+|   |       |   |       LOCK
+|   |       |   |       LOG
+|   |       |   |       LOG.old
+|   |       |   |       
+|   |       |   +---SignalDB
+|   |       |   |       LOCK
+|   |       |   |       LOG
+|   |       |   |       LOG.old
+|   |       |   |       
+|   |       |   \---SignalStorageConfigDB
+|   |       |           LOCK
+|   |       |           LOG
+|   |       |           LOG.old
+|   |       |           
+|   |       +---Service Worker
+|   |       |   \---Database
+|   |       |           000003.log
+|   |       |           000005.ldb
+|   |       |           000006.log
+|   |       |           000008.log
+|   |       |           000010.ldb
+|   |       |           000011.log
+|   |       |           CURRENT
+|   |       |           LOCK
+|   |       |           LOG
+|   |       |           LOG.old
+|   |       |           MANIFEST-000002
+|   |       |           MANIFEST-000004
+|   |       |           MANIFEST-000007
+|   |       |           MANIFEST-000009
+|   |       |           
+|   |       +---Session Storage
+|   |       |       000003.log
+|   |       |       CURRENT
+|   |       |       LOCK
+|   |       |       LOG
+|   |       |       MANIFEST-000002
+|   |       |       
+|   |       +---Sessions
+|   |       |       Session_13443005439944932
+|   |       |       Session_13443005911955470
+|   |       |       Session_13443006017043289
+|   |       |       Session_13443093474219609
+|   |       |       Tabs_13443005603038177
+|   |       |       Tabs_13443005912099271
+|   |       |       Tabs_13443006017182493
+|   |       |       Tabs_13443093474452033
+|   |       |       
+|   |       +---Sessions_Encrypted
+|   |       |       Session_13443005439948326
+|   |       |       Session_13443005911957557
+|   |       |       Session_13443006017045742
+|   |       |       Session_13443093474222527
+|   |       |       Tabs_13443005603041580
+|   |       |       Tabs_13443005912101216
+|   |       |       Tabs_13443006017183734
+|   |       |       Tabs_13443093474452873
+|   |       |       
+|   |       +---Shared Dictionary
+|   |       |   |   db
+|   |       |   |   db-journal
+|   |       |   |   
+|   |       |   \---cache
+|   |       |       |   103fa562ef1cbed2_0
+|   |       |       |   14fe6a4a69080627_0
+|   |       |       |   1e0e0ca3e9fc6a46_0
+|   |       |       |   2cb73ce5c8730191_0
+|   |       |       |   306a188d74f9211e_0
+|   |       |       |   38c95f87d55c67e9_0
+|   |       |       |   58617101c72b92ad_0
+|   |       |       |   814972892912bec3_0
+|   |       |       |   aa3a66955792aa19_0
+|   |       |       |   b8ed9bb052bd4f21_0
+|   |       |       |   ba82d123112b31bd_0
+|   |       |       |   cf7bbf291ecaf632_0
+|   |       |       |   da3d135b85f66b15_0
+|   |       |       |   e0201370a7de96be_0
+|   |       |       |   e10736ff9d9b79a7_0
+|   |       |       |   e10e5f78a30bf38e_0
+|   |       |       |   index
+|   |       |       |   
+|   |       |       \---index-dir
+|   |       |               the-real-index
+|   |       |               
+|   |       +---shared_proto_db
+|   |       |   |   000003.log
+|   |       |   |   000005.ldb
+|   |       |   |   000006.log
+|   |       |   |   000008.ldb
+|   |       |   |   000009.log
+|   |       |   |   CURRENT
+|   |       |   |   LOCK
+|   |       |   |   LOG
+|   |       |   |   LOG.old
+|   |       |   |   MANIFEST-000002
+|   |       |   |   MANIFEST-000004
+|   |       |   |   MANIFEST-000007
+|   |       |   |   
+|   |       |   \---metadata
+|   |       |           000003.log
+|   |       |           000005.ldb
+|   |       |           000006.log
+|   |       |           000008.ldb
+|   |       |           000009.log
+|   |       |           CURRENT
+|   |       |           LOCK
+|   |       |           LOG
+|   |       |           LOG.old
+|   |       |           MANIFEST-000002
+|   |       |           MANIFEST-000004
+|   |       |           MANIFEST-000007
+|   |       |           
+|   |       +---Site Characteristics Database
+|   |       |       000003.log
+|   |       |       000005.ldb
+|   |       |       000006.log
+|   |       |       000008.ldb
+|   |       |       000009.log
+|   |       |       CURRENT
+|   |       |       LOCK
+|   |       |       LOG
+|   |       |       LOG.old
+|   |       |       MANIFEST-000002
+|   |       |       MANIFEST-000004
+|   |       |       MANIFEST-000007
+|   |       |       
+|   |       +---Sync Data
+|   |       |   \---LevelDB
+|   |       |           000003.log
+|   |       |           000005.ldb
+|   |       |           000006.log
+|   |       |           000008.log
+|   |       |           CURRENT
+|   |       |           LOCK
+|   |       |           LOG
+|   |       |           LOG.old
+|   |       |           MANIFEST-000002
+|   |       |           MANIFEST-000004
+|   |       |           MANIFEST-000007
+|   |       |           
+|   |       \---WebStorage
+|   |               QuotaManager
+|   |               QuotaManager-journal
+|   |               
+|   +---dartpad
+|   |       web_plugin_registrant.dart
+|   |       
+|   +---extension_discovery
+|   |       vs_code.json
+|   |       
+|   +---flutter_build
+|   |   |   dart_plugin_registrant.dart
+|   |   |   
+|   |   +---87637175d0217991262be8e61d180a72
+|   |   |       .filecache
+|   |   |       app.dill
+|   |   |       app.dill.deps
+|   |   |       dart2js.d
+|   |   |       dart2js.stamp
+|   |   |       dart2wasm.stamp
+|   |   |       dart_build.d
+|   |   |       dart_build.stamp
+|   |   |       dart_build_result.json
+|   |   |       flutter_assets.d
+|   |   |       gen_localizations.stamp
+|   |   |       main.dart
+|   |   |       main.dart.js
+|   |   |       main.dart.js.deps
+|   |   |       outputs.json
+|   |   |       service_worker.d
+|   |   |       web_entrypoint.stamp
+|   |   |       web_plugin_registrant.dart
+|   |   |       web_release_bundle.stamp
+|   |   |       web_resources.d
+|   |   |       web_service_worker.stamp
+|   |   |       web_static_assets.stamp
+|   |   |       web_templated_files.stamp
+|   |   |       
+|   |   \---d3aa1140958e41640c2dbb49743301e4
+|   |           .filecache
+|   |           app.dill
+|   |           app.dill.deps
+|   |           dart2js.d
+|   |           dart2js.stamp
+|   |           dart2wasm.stamp
+|   |           dart_build.d
+|   |           dart_build.stamp
+|   |           dart_build_result.json
+|   |           flutter_assets.d
+|   |           gen_localizations.stamp
+|   |           main.dart
+|   |           main.dart.js
+|   |           main.dart.js.deps
+|   |           outputs.json
+|   |           service_worker.d
+|   |           web_entrypoint.stamp
+|   |           web_plugin_registrant.dart
+|   |           web_release_bundle.stamp
+|   |           web_resources.d
+|   |           web_service_worker.stamp
+|   |           web_static_assets.stamp
+|   |           web_templated_files.stamp
+|   |           
+|   \---hooks_runner
+|       +---objective_c
+|       |   +---337ce265dc
+|       |   |   |   .lock
+|       |   |   |   dependencies.dependencies_hash_file.json
+|       |   |   |   hook.dependencies_hash_file.json
+|       |   |   |   hook.dill
+|       |   |   |   hook.dill.d
+|       |   |   |   input.json
+|       |   |   |   output.json
+|       |   |   |   stderr.txt
+|       |   |   |   stdout.txt
+|       |   |   |   
+|       |   |   \---out
+|       |   +---6782ff62a0
+|       |   |   |   .lock
+|       |   |   |   dependencies.dependencies_hash_file.json
+|       |   |   |   hook.dependencies_hash_file.json
+|       |   |   |   hook.dill
+|       |   |   |   hook.dill.d
+|       |   |   |   input.json
+|       |   |   |   output.json
+|       |   |   |   stderr.txt
+|       |   |   |   stdout.txt
+|       |   |   |   
+|       |   |   \---out
+|       |   \---8e04c28b44
+|       |       |   .lock
+|       |       |   dependencies.dependencies_hash_file.json
+|       |       |   hook.dependencies_hash_file.json
+|       |       |   hook.dill
+|       |       |   hook.dill.d
+|       |       |   input.json
+|       |       |   output.json
+|       |       |   stderr.txt
+|       |       |   stdout.txt
+|       |       |   
+|       |       \---out
+|       \---shared
+|           \---objective_c
+|               |   .lock
+|               |   
+|               \---build
+|                   +---337ce265dc
+|                   +---6782ff62a0
+|                   \---8e04c28b44
++---.idea
+|   |   modules.xml
+|   |   workspace.xml
+|   |   
+|   +---libraries
+|   |       Dart_SDK.xml
+|   |       KotlinJavaRuntime.xml
+|   |       
+|   \---runConfigurations
+|           main_dart.xml
+|           
++---android
+|   |   .gitignore
+|   |   arthania_store_android.iml
+|   |   build.gradle.kts
+|   |   gradle.properties
+|   |   gradlew
+|   |   gradlew.bat
+|   |   local.properties
+|   |   settings.gradle.kts
+|   |   
+|   +---.gradle
+|   |   +---9.1.0
+|   |   |   |   gc.properties
+|   |   |   |   
+|   |   |   +---checksums
+|   |   |   |       checksums.lock
+|   |   |   |       
+|   |   |   +---executionHistory
+|   |   |   |       executionHistory.lock
+|   |   |   |       
+|   |   |   +---expanded
+|   |   |   +---fileChanges
+|   |   |   |       last-build.bin
+|   |   |   |       
+|   |   |   +---fileHashes
+|   |   |   |       fileHashes.bin
+|   |   |   |       fileHashes.lock
+|   |   |   |       resourceHashesCache.bin
+|   |   |   |       
+|   |   |   \---vcsMetadata
+|   |   +---buildOutputCleanup
+|   |   |       buildOutputCleanup.lock
+|   |   |       cache.properties
+|   |   |       
+|   |   +---noVersion
+|   |   |       buildLogic.lock
+|   |   |       
+|   |   \---vcs-1
+|   |           gc.properties
+|   |           
+|   +---app
+|   |   |   build.gradle.kts
+|   |   |   
+|   |   \---src
+|   |       +---debug
+|   |       |       AndroidManifest.xml
+|   |       |       
+|   |       +---main
+|   |       |   |   AndroidManifest.xml
+|   |       |   |   
+|   |       |   +---java
+|   |       |   |   \---io
+|   |       |   |       \---flutter
+|   |       |   |           \---plugins
+|   |       |   |                   GeneratedPluginRegistrant.java
+|   |       |   |                   
+|   |       |   +---kotlin
+|   |       |   |   \---com
+|   |       |   |       \---example
+|   |       |   |           \---arthania_store
+|   |       |   |                   MainActivity.kt
+|   |       |   |                   
+|   |       |   \---res
+|   |       |       +---drawable
+|   |       |       |       launch_background.xml
+|   |       |       |       
+|   |       |       +---drawable-v21
+|   |       |       |       launch_background.xml
+|   |       |       |       
+|   |       |       +---mipmap-hdpi
+|   |       |       |       ic_launcher.png
+|   |       |       |       
+|   |       |       +---mipmap-mdpi
+|   |       |       |       ic_launcher.png
+|   |       |       |       
+|   |       |       +---mipmap-xhdpi
+|   |       |       |       ic_launcher.png
+|   |       |       |       
+|   |       |       +---mipmap-xxhdpi
+|   |       |       |       ic_launcher.png
+|   |       |       |       
+|   |       |       +---mipmap-xxxhdpi
+|   |       |       |       ic_launcher.png
+|   |       |       |       
+|   |       |       +---values
+|   |       |       |       styles.xml
+|   |       |       |       
+|   |       |       \---values-night
+|   |       |               styles.xml
+|   |       |               
+|   |       \---profile
+|   |               AndroidManifest.xml
+|   |               
+|   \---gradle
+|       \---wrapper
+|               gradle-wrapper.jar
+|               gradle-wrapper.properties
+|               
++---assets
+|   +---fonts
+|   |       README.md
+|   |       
+|   \---images
+|           ava_chibi.png
+|           ava_chibi_1.png
+|           flow web.png
+|           header.png
+|           pemesanan.gif
+|           qr_deco.png
+|           
++---backend_laragon
+|   |   .env.example
+|   |   .gitignore
+|   |   README.md
+|   |   
+|   +---config
+|   |       database.php
+|   |       env.php
+|   |       
+|   +---public
+|   |       .htaccess
+|   |       index.php
+|   |       
+|   +---sql
+|   |       schema.sql
+|   |       
+|   \---storage
+|       \---proofs
+|               .gitkeep
+|               
++---build
+|   |   1e57b4283dd269ba75191ea2755bf355.cache.dill.track.dill
+|   |   
+|   +---65b297223fbfda11158c796c9ea31ee3
+|   |       gen_dart_plugin_registrant.stamp
+|   |       gen_localizations.stamp
+|   |       _composite.stamp
+|   |       
+|   +---flutter_assets
+|   |   |   AssetManifest.bin
+|   |   |   AssetManifest.bin.json
+|   |   |   FontManifest.json
+|   |   |   NOTICES
+|   |   |   
+|   |   +---assets
+|   |   |   \---images
+|   |   |           ava_chibi.png
+|   |   |           ava_chibi_1.png
+|   |   |           header.png
+|   |   |           pemesanan.gif
+|   |   |           qr_deco.png
+|   |   |           
+|   |   +---fonts
+|   |   |       MaterialIcons-Regular.otf
+|   |   |       
+|   |   +---packages
+|   |   |   \---cupertino_icons
+|   |   |       \---assets
+|   |   |               CupertinoIcons.ttf
+|   |   |               
+|   |   \---shaders
+|   |           ink_sparkle.frag
+|   |           stretch_effect.frag
+|   |           
+|   +---native_assets
+|   |   \---windows
+|   |           native_assets.json
+|   |           
+|   +---reports
+|   |   \---problems
+|   |           problems-report.html
+|   |           
+|   +---test_cache
+|   |   \---build
+|   |           1e57b4283dd269ba75191ea2755bf355.cache.dill.track.dill
+|   |           
+|   +---unit_test_assets
+|   |   |   AssetManifest.bin
+|   |   |   FontManifest.json
+|   |   |   NativeAssetsManifest.json
+|   |   |   NOTICES.Z
+|   |   |   
+|   |   +---assets
+|   |   |   \---images
+|   |   |           ava_chibi.png
+|   |   |           ava_chibi_1.png
+|   |   |           header.png
+|   |   |           pemesanan.gif
+|   |   |           qr_deco.png
+|   |   |           
+|   |   +---fonts
+|   |   |       MaterialIcons-Regular.otf
+|   |   |       
+|   |   +---packages
+|   |   |   \---cupertino_icons
+|   |   |       \---assets
+|   |   |               CupertinoIcons.ttf
+|   |   |               
+|   |   \---shaders
+|   |           ink_sparkle.frag
+|   |           stretch_effect.frag
+|   |           
+|   \---web
+|       |   .last_build_id
+|       |   favicon.ico
+|       |   favicon.png
+|       |   flutter.js
+|       |   flutter_bootstrap.js
+|       |   flutter_service_worker.js
+|       |   index.html
+|       |   main.dart.js
+|       |   manifest.json
+|       |   version.json
+|       |   
+|       +---assets
+|       |   |   AssetManifest.bin
+|       |   |   AssetManifest.bin.json
+|       |   |   FontManifest.json
+|       |   |   NOTICES
+|       |   |   
+|       |   +---assets
+|       |   |   \---images
+|       |   |           ava_chibi.png
+|       |   |           ava_chibi_1.png
+|       |   |           header.png
+|       |   |           pemesanan.gif
+|       |   |           qr_deco.png
+|       |   |           
+|       |   +---fonts
+|       |   |       MaterialIcons-Regular.otf
+|       |   |       
+|       |   +---packages
+|       |   |   \---cupertino_icons
+|       |   |       \---assets
+|       |   |               CupertinoIcons.ttf
+|       |   |               
+|       |   \---shaders
+|       |           ink_sparkle.frag
+|       |           stretch_effect.frag
+|       |           
+|       +---canvaskit
+|       |   |   canvaskit.js
+|       |   |   canvaskit.js.symbols
+|       |   |   canvaskit.wasm
+|       |   |   skwasm.js
+|       |   |   skwasm.js.symbols
+|       |   |   skwasm.wasm
+|       |   |   skwasm_heavy.js
+|       |   |   skwasm_heavy.js.symbols
+|       |   |   skwasm_heavy.wasm
+|       |   |   wimp.js
+|       |   |   wimp.js.symbols
+|       |   |   wimp.wasm
+|       |   |   
+|       |   +---chromium
+|       |   |       canvaskit.js
+|       |   |       canvaskit.js.symbols
+|       |   |       canvaskit.wasm
+|       |   |       
+|       |   \---experimental_webparagraph
+|       |           canvaskit.js
+|       |           canvaskit.js.symbols
+|       |           canvaskit.wasm
+|       |           
+|       \---icons
+|               Icon-192.png
+|               Icon-512.png
+|               Icon-maskable-192.png
+|               Icon-maskable-512.png
+|               
++---ios
+|   |   .gitignore
+|   |   
+|   +---Flutter
+|   |   |   AppFrameworkInfo.plist
+|   |   |   Debug.xcconfig
+|   |   |   flutter_export_environment.sh
+|   |   |   Generated.xcconfig
+|   |   |   Release.xcconfig
+|   |   |   
+|   |   \---ephemeral
+|   |       |   flutter_lldbinit
+|   |       |   flutter_lldb_helper.py
+|   |       |   flutter_native_integration.env
+|   |       |   
+|   |       \---Packages
+|   |           +---.packages
+|   |           \---FlutterGeneratedPluginSwiftPackage
+|   |               |   Package.swift
+|   |               |   
+|   |               \---Sources
+|   |                   \---FlutterGeneratedPluginSwiftPackage
+|   |                           FlutterGeneratedPluginSwiftPackage.swift
+|   |                           
+|   +---Runner
+|   |   |   AppDelegate.swift
+|   |   |   GeneratedPluginRegistrant.h
+|   |   |   GeneratedPluginRegistrant.m
+|   |   |   Info.plist
+|   |   |   Runner-Bridging-Header.h
+|   |   |   SceneDelegate.swift
+|   |   |   
+|   |   +---Assets.xcassets
+|   |   |   +---AppIcon.appiconset
+|   |   |   |       Contents.json
+|   |   |   |       Icon-App-1024x1024@1x.png
+|   |   |   |       Icon-App-20x20@1x.png
+|   |   |   |       Icon-App-20x20@2x.png
+|   |   |   |       Icon-App-20x20@3x.png
+|   |   |   |       Icon-App-29x29@1x.png
+|   |   |   |       Icon-App-29x29@2x.png
+|   |   |   |       Icon-App-29x29@3x.png
+|   |   |   |       Icon-App-40x40@1x.png
+|   |   |   |       Icon-App-40x40@2x.png
+|   |   |   |       Icon-App-40x40@3x.png
+|   |   |   |       Icon-App-60x60@2x.png
+|   |   |   |       Icon-App-60x60@3x.png
+|   |   |   |       Icon-App-76x76@1x.png
+|   |   |   |       Icon-App-76x76@2x.png
+|   |   |   |       Icon-App-83.5x83.5@2x.png
+|   |   |   |       
+|   |   |   \---LaunchImage.imageset
+|   |   |           Contents.json
+|   |   |           LaunchImage.png
+|   |   |           LaunchImage@2x.png
+|   |   |           LaunchImage@3x.png
+|   |   |           README.md
+|   |   |           
+|   |   \---Base.lproj
+|   |           LaunchScreen.storyboard
+|   |           Main.storyboard
+|   |           
+|   +---Runner.xcodeproj
+|   |   |   project.pbxproj
+|   |   |   
+|   |   +---project.xcworkspace
+|   |   |   |   contents.xcworkspacedata
+|   |   |   |   
+|   |   |   \---xcshareddata
+|   |   |           IDEWorkspaceChecks.plist
+|   |   |           WorkspaceSettings.xcsettings
+|   |   |           
+|   |   \---xcshareddata
+|   |       \---xcschemes
+|   |               Runner.xcscheme
+|   |               
+|   +---Runner.xcworkspace
+|   |   |   contents.xcworkspacedata
+|   |   |   
+|   |   \---xcshareddata
+|   |           IDEWorkspaceChecks.plist
+|   |           WorkspaceSettings.xcsettings
+|   |           
+|   \---RunnerTests
+|           RunnerTests.swift
+|           
++---lib
+|   |   main.dart
+|   |   
+|   +---core
+|   |   +---config
+|   |   |       app_config.dart
+|   |   |       
+|   |   +---theme
+|   |   |       arthania_theme.dart
+|   |   |       
+|   |   \---utils
+|   |           formatters.dart
+|   |           url_helper.dart
+|   |           
+|   +---data
+|   |   +---datasources
+|   |   |       auth_remote_datasource.dart
+|   |   |       catalog_remote_datasource.dart
+|   |   |       local_mock_store.dart
+|   |   |       order_remote_datasource.dart
+|   |   |       
+|   |   +---models
+|   |   |       app_user.dart
+|   |   |       cart_item.dart
+|   |   |       order.dart
+|   |   |       product.dart
+|   |   |       
+|   |   \---repositories
+|   |           auth_repository.dart
+|   |           catalog_repository.dart
+|   |           order_repository.dart
+|   |           
+|   +---presentation
+|   |   +---pages
+|   |   |       admin_dashboard_page.dart
+|   |   |       cart_page.dart
+|   |   |       catalog_page.dart
+|   |   |       category_page.dart
+|   |   |       info_guidelines_page.dart
+|   |   |       landing_page.dart
+|   |   |       login_page.dart
+|   |   |       payment_qris_page.dart
+|   |   |       register_page.dart
+|   |   |       store_shell_page.dart
+|   |   |       
+|   |   \---widgets
+|   |           coquette_shell.dart
+|   |           dashed_border_box.dart
+|   |           header_banner.dart
+|   |           product_card.dart
+|   |           spinning_cd_widget.dart
+|   |           status_badge.dart
+|   |           
+|   +---services
+|   |       qris_service.dart
+|   |       
+|   \---state
+|           store_controller.dart
+|           
++---linux
+|   |   .gitignore
+|   |   CMakeLists.txt
+|   |   
+|   +---flutter
+|   |       CMakeLists.txt
+|   |       generated_plugins.cmake
+|   |       generated_plugin_registrant.cc
+|   |       generated_plugin_registrant.h
+|   |       
+|   \---runner
+|           CMakeLists.txt
+|           main.cc
+|           my_application.cc
+|           my_application.h
+|           
++---macos
+|   |   .gitignore
+|   |   
+|   +---Flutter
+|   |   |   Flutter-Debug.xcconfig
+|   |   |   Flutter-Release.xcconfig
+|   |   |   GeneratedPluginRegistrant.swift
+|   |   |   
+|   |   \---ephemeral
+|   |       |   Flutter-Generated.xcconfig
+|   |       |   flutter_export_environment.sh
+|   |       |   flutter_native_integration.env
+|   |       |   
+|   |       \---Packages
+|   |           +---.packages
+|   |           \---FlutterGeneratedPluginSwiftPackage
+|   |               |   Package.swift
+|   |               |   
+|   |               \---Sources
+|   |                   \---FlutterGeneratedPluginSwiftPackage
+|   |                           FlutterGeneratedPluginSwiftPackage.swift
+|   |                           
+|   +---Runner
+|   |   |   AppDelegate.swift
+|   |   |   DebugProfile.entitlements
+|   |   |   Info.plist
+|   |   |   MainFlutterWindow.swift
+|   |   |   Release.entitlements
+|   |   |   
+|   |   +---Assets.xcassets
+|   |   |   \---AppIcon.appiconset
+|   |   |           app_icon_1024.png
+|   |   |           app_icon_128.png
+|   |   |           app_icon_16.png
+|   |   |           app_icon_256.png
+|   |   |           app_icon_32.png
+|   |   |           app_icon_512.png
+|   |   |           app_icon_64.png
+|   |   |           Contents.json
+|   |   |           
+|   |   +---Base.lproj
+|   |   |       MainMenu.xib
+|   |   |       
+|   |   \---Configs
+|   |           AppInfo.xcconfig
+|   |           Debug.xcconfig
+|   |           Release.xcconfig
+|   |           Warnings.xcconfig
+|   |           
+|   +---Runner.xcodeproj
+|   |   |   project.pbxproj
+|   |   |   
+|   |   +---project.xcworkspace
+|   |   |   \---xcshareddata
+|   |   |           IDEWorkspaceChecks.plist
+|   |   |           
+|   |   \---xcshareddata
+|   |       \---xcschemes
+|   |               Runner.xcscheme
+|   |               
+|   +---Runner.xcworkspace
+|   |   |   contents.xcworkspacedata
+|   |   |   
+|   |   \---xcshareddata
+|   |           IDEWorkspaceChecks.plist
+|   |           
+|   \---RunnerTests
+|           RunnerTests.swift
+|           
++---scripts
+|       download_fonts.ps1
+|       
++---supabase
+|   |   schema.sql
+|   |   
+|   \---functions
+|       \---create-qris
+|               index.ts
+|               
++---test
+|       flow_smoke_test.dart
+|       qris_payment_test.dart
+|       widget_test.dart
+|       
++---web
+|   |   favicon.ico
+|   |   favicon.png
+|   |   index.html
+|   |   manifest.json
+|   |   
+|   \---icons
+|           Icon-192.png
+|           Icon-512.png
+|           Icon-maskable-192.png
+|           Icon-maskable-512.png
+|           
+\---windows
+    |   .gitignore
+    |   CMakeLists.txt
+    |   
+    +---flutter
+    |   |   CMakeLists.txt
+    |   |   generated_plugins.cmake
+    |   |   generated_plugin_registrant.cc
+    |   |   generated_plugin_registrant.h
+    |   |   
+    |   \---ephemeral
+    |       \---.plugin_symlinks
+    \---runner
+        |   CMakeLists.txt
+        |   flutter_window.cpp
+        |   flutter_window.h
+        |   main.cpp
+        |   resource.h
+        |   runner.exe.manifest
+        |   Runner.rc
+        |   utils.cpp
+        |   utils.h
+        |   win32_window.cpp
+        |   win32_window.h
+        |   
+        \---resources
+                app_icon.ico
+                
